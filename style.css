@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+:root {
+    --primary: #4A90E2;
+    --dark: #333;
+    --light: #f4f4f4;
+    --danger: #e74c3c;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+body { background-color: #fff; color: var(--dark); line-height: 1.6; }
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+/* Navbar */
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; border-bottom: 1px solid #eee; }
+.logo-md { font-weight: 700; font-size: 24px; color: var(--primary); text-decoration: none; }
+.nav-btn-container { list-style: none; display: flex; gap: 15px; }
+.nav-btn-container a { text-decoration: none; font-weight: 700; }
+
+/* Buttons */
+.btn { padding: 10px 20px; border-radius: 5px; cursor: pointer; border: none; transition: 0.3s; text-decoration: none; display: inline-block;font-weight: 700; font-size: 1rem;
+}
+
+.btn-primary { background-color: var(--primary); color: #fff; }
+.btn-primary:hover { background-color: #357ABD; }
+.btn-primary-outline { border: 2px solid var(--primary); color: var(--primary); background: transparent; }
+.btn-primary-outline:hover { background-color: var(--primary); color: #fff; }
+
+/* Forms */
+.form-section { max-width: 500px; margin: 50px auto; padding: 30px; box-shadow: 0 0 20px rgba(0,0,0,0.1); border-radius: 10px; }
+.form-heading { text-align: center; margin-bottom: 20px; color: var(--dark); font-weight: 700; }
+.form-group { margin-bottom: 15px; }
+.form-group label { display: block; margin-bottom: 5px; font-weight: 700; }
+.form-control { width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px; font-size: 16px; }
+
+/* Error Message */
+.error-msg { color: var(--danger); font-size: 1rem; margin-bottom: 15px; text-align: center; font-weight: 700; background-color: #fde8e8; padding: 10px; border-radius: 5px;border: 1px solid var(--danger);
+}
+
+/* Table */
+.data-table { width: 100%; border-collapse: collapse; margin-top: 30px; }
+.data-table th, .data-table td { padding: 12px; border-bottom: 1px solid #ddd; text-align: left; }
+.data-table th { background-color: var(--primary); color: #fff; font-weight: 700; }
+.hero-heading { font-size: 2.5rem; text-align: center; margin-top: 40px; font-weight: 700; }
+.highlight { color: var(--primary); }
